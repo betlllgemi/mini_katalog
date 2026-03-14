@@ -21,7 +21,7 @@ Bu proje, Flutter eğitim sürecinde öğrenilen temel widget yapıları, API en
 
 ## ⚙️ Çalıştırma Adımları
 
-1. Bu projeyi bilgisayarınıza klonlayın: `git clone <senin-github-linkin>`
+1. Bu projeyi bilgisayarınıza klonlayın: `git clone <(https://github.com/betlllgemi/mini_katalog)>`
 2. Proje dizinine gidin: `cd mini_katalog`
 3. Paketleri yükleyin: `flutter pub get`
 4. Uygulamayı çalıştırın: `flutter run`
